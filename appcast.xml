@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Pricebeat</title>
+    <item>
+      <title>Pricebeat 2.2.0</title>
+      <pubDate>Thu, 03 Dec 2026 05:06:15 GMT</pubDate>
+      <sparkle:version>22000</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>Pricebeat 2.2.0 adds signed in-app updates. Choose **Check for Updates…** from the Pricebeat menu bar item. Pricebeat can also check in the background and asks before installing an update.&lt;br/&gt;
+&lt;br/&gt;
+New installs start in English with QQQ and VOO in the watchlist. Existing watchlists, alerts, and language settings carry over.&lt;br/&gt;
+&lt;br/&gt;
+**Install:** Download `Pricebeat-2.2.0.zip` under Assets, unzip it, and move `Pricebeat.app` to Applications. If upgrading from 2.1.1 or earlier, quit Pricebeat and replace the old app once.&lt;br/&gt;
+&lt;br/&gt;
+**Requirements:** Apple silicon Mac, macOS 14 or later. This build uses ad-hoc signing. macOS may require you to approve the app on first launch.</description>
+      <enclosure url="https://github.com/Big0Cat/Pricebeat/releases/download/v2.2.0/Pricebeat-2.2.0.zip" sparkle:edSignature="4Sco3lro74nkBSyHjyY+XxEkuIMVCMpF4Fea9oVZSURWDCs3iPQ8u6/lOD+jg4l/eTWA/MzUVR7SllAfejvSCw==" length="2559219" type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
